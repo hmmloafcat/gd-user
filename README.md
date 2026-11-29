@@ -10,7 +10,7 @@ i forgot
 
 install Node.js on https://nodejs.org (or on Linux [Debian], use `sudo apt install nodejs npm`)
 
-run on CMD or PS:
+run on any mainstream shell (bash, powershell, cmd, zsh, etc.):
 ```
 cd PATH/HERE
 node index.js
