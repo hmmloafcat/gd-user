@@ -5,3 +5,14 @@ this is a GD user generator that basically catches GD Browser's API from [Colon]
 features:
 
 i forgot
+
+## so... how do i run this?
+
+install Node.js on https://nodejs.org (or on Linux [Debian], use `sudo apt install nodejs npm`)
+
+run on CMD or PS:
+```
+cd PATH/HERE
+node index.js
+```
+enter localhost:3000 on your preffered browser
